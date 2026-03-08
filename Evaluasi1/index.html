@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Sistem Sederhana</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HEADER 6 GAMBAR -->
+<div class="header-images">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+<img src="https://media.licdn.com/dms/image/v2/D4D1BAQHWsge7WwdHig/company-background_10000/company-background_10000/0/1654575098293/itenas_cover?e=2147483647&v=beta&t=p4nwIPIvD2wDLy5dxfU4hpB7VZmTOIcL3OgURYE_WCg">
+</div>
+
+<!-- HOME -->
+<div id="home" class="content">
+
+<p>klik button disamping >></p>
+
+<button onclick="shout()">Shout</button>
+<button onclick="tampilMenu()">Menu</button>
+<button onclick="tampilCalculator()">Calculator</button>
+
+</div>
+
+
+<!-- MENU MAKANAN -->
+<div id="menu" class="content hidden">
+
+<h3>Menu Makanan</h3>
+
+<table>
+
+<tr>
+<th>No</th>
+<th>Makanan</th>
+<th>Harga</th>
+<th>Pesan</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Bakso Istimewa</td>
+<td>12000</td>
+<td><input type="number" id="bakso" value="0" onkeyup="hitungTotal()"></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Soto Spesial</td>
+<td>10000</td>
+<td><input type="number" id="soto" value="0" onkeyup="hitungTotal()"></td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Mie Ayam Super</td>
+<td>15000</td>
+<td><input type="number" id="mie" value="0" onkeyup="hitungTotal()"></td>
+</tr>
+
+</table>
+
+<p>Total : <span id="total">0</span></p>
+<p>Diskon : <span id="diskon">0</span></p>
+<p>Bayar : <span id="bayar">0</span></p>
+
+<button onclick="resetMenu()">Reset</button>
+<button onclick="kembaliHome()">Home</button>
+
+</div>
+
+
+<!-- CALCULATOR -->
+<div id="calculator" class="content hidden">
+
+<h3>Calculator</h3>
+
+<input type="number" id="angka1">
+
+<select id="operator">
+<option>+</option>
+<option>-</option>
+<option>*</option>
+<option>/</option>
+</select>
+
+<input type="number" id="angka2">
+
+<button onclick="hitungCalc()">Hitung</button>
+
+<input type="text" id="hasil" readonly>
+
+<br><br>
+
+<button onclick="kembaliHome()">Home</button>
+
+</div>
+
+<footer>
+280224<br>
+Sistem Informasi | ITENAS 2024
+</footer>
+
+</div>
+
+</body>
+</html>
